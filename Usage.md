@@ -32,23 +32,23 @@ $attributes = [
 $form = new \PHPForms\Form($fields, $attributes);
 ```
 
-Now that you created your form, you can (optionally) generate it's HTML code using.
+Now that you created your form, you can (optionally) generate its HTML code using.
 
 ```php
-    $form->getHTML();
+$form->getHTML();
 ```
 
 ### Validating data
 
-After creating the form, you can validate the submitted data using the `\PHPForms\Validator()` .
+After creating the form, you can validate the submitted data using `\PHPForms\Validator()`.
 
 ```php
 $validator = new \PHPForms\Validator($form, $data, $validations);
 ```
 
-The `$form` is the `\PHPForms\Form()` object you created earlier, `$data` is the submitted data, usually you will want to pass `$_POST` to the Validator.
+The `$form` is the `\PHPForms\Form()` object you created earlier. `$data` is the submitted data, usually, you will want to pass `$_POST` to the Validator.
 
-`$validations` is any object that extends the `\PHPForms\Validation()` abstract class and contains the validation rules, PHPForms comes already with a set of rules in the `\PHPForms\Validations()` class.
+`$validations` is an object that extends the `\PHPForms\Validation()` abstract class and contains the validation rules, PHPForms comes already with a set of rules in the `\PHPForms\Validations()` class.
 
 ```php
 $validations = new \PHPForms\Validations($errors);
@@ -104,7 +104,7 @@ if ($validator->isValid()) {
 }
 ```
 
-This will result in a CSV file containing the data submitted in the form, if the file already contains data it'll be appended to it.
+This will result in a CSV file containing the data submitted in the form. If the file already contains data it'll be appended to it.
 If you want to map field names to different column names use the `setMap()` method:
 
 ```php
