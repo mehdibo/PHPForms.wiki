@@ -46,11 +46,13 @@ class CustomRules extends \PHPForms\Validations
     public function ruleName(string $value):bool
     {
         // Do the checkings
+        // Return TRUE if the data is valid
     }
 
     public function ruleThatTakesArguments(string $value, string $args):bool
     {
         // Do things
+        // Return TRUE if the data is valid
     }
 }
 ```
@@ -58,7 +60,7 @@ class CustomRules extends \PHPForms\Validations
 
 `$args` is optional if you want your rule to take arguments (like the inList rule for example), and you can pass it to the `rules` option in your Form like this `ruleThatTakesArguments[argument]`.
 
-Don't forget to add your own error messages.
+> Don't forget to add your rules' error messages to the existing ones.
 
 Then you will have to pass it to the validator:
 ```php
