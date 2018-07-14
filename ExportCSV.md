@@ -4,7 +4,6 @@ The `\PHPForms\ExportCSV()` class is used to export data to a CSV file.
 
   * [Methods](#phpformsexportcsv-methods)
 
-
 ## `\PHPForms\ExportCSV()` methods
 
   * [__construct](#construct)
@@ -28,10 +27,12 @@ Add data to be exported, if data exists with the same field name its value will 
 ### setMap
   * Arguments:
     * `array $map`: Map to set
+
 Add a map to the exporter, if a map already exists it will be overwritten. [More on maps](https://github.com/mehdibo/PHPForms/wiki/Exporter#maps)
 
 ### export
   * Returns: bool
+
 Export the data to the CSV file, return TRUE on success or FALSE otherwise.
 If a file already exists the data will be appended to it.
 If no file was found a new one will be created.
