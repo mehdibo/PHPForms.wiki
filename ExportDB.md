@@ -43,4 +43,4 @@ Set the table name where to save the data.
 
 Inserts the data into a database, return TRUE on success or FALSE otherwise.
 The data will be escaped automatically by PDO.
-Field names and tables are escaped too and surrounded by backticks `.
+Field names and the table name are escaped too and surrounded by backticks `.
