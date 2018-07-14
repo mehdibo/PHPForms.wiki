@@ -1,6 +1,8 @@
-# Forms
+## Content
 
-Documentation for using the `\PHPForms\Form()` class
+  * [Methods](#phpformsform-methods)
+  * [Fields options](#fields-options)
+
 
 ## `\PHPForms\Form()` methods
 
