@@ -54,7 +54,20 @@ The `field_name` is the input's name.
 
 Available options are:
 
-  * `label`: The label is used when creating the form's HTML, its value is passed to the `placeholder` attribute.
-  * `type`: Valid options are the same as the ones for the `type` attribute plus `textarea`.
-  * `rules`: These are the rules used to validate the submitted data, rules are separated by a pipe |. (e.g. 'rule1|rule2|rule3'). If no rules are set the data is marked as valid.
-  * `attribs`: Input's attributes, used when creating the form's HTML. The value is an array of `'attribute' => 'value'`
+`label`:
+
+The label is used in error messages and as a `placeholder` when creating the form's HTML.
+
+`type`:
+
+Valid options are the same as the ones for the `type` attribute, to create a text box use the `textarea` value.
+
+`rules`:
+
+These are the rules used to validate the submitted data, rules are separated by a pipe | (e.g. `rule1|rule2`).
+If no rules were set the data is considered valid. 
+
+`attribs`:
+
+Input's attributes, used when creating the form's HTML.
+The value is an array of `'attribute' => 'value'`.
