@@ -1,3 +1,5 @@
+A `Form` object represents the form, the fields and their options, It'll be passed to the [`\PHPForms\Validator()`](https://github.com/mehdibo/PHPForms/wiki/Validator) to do the validations.
+
 ## Content
 
   * [Methods](#phpformsform-methods)
