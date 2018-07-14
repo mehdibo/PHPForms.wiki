@@ -69,7 +69,9 @@ Valid options are the same as the ones for the `type` attribute, to create a tex
 `rules`:
 
 These are the rules used to validate the submitted data, rules are separated by a pipe | (e.g. `rule1|rule2`).
-If no rules were set the data is considered valid. 
+If no rules were set the data is considered valid.
+
+[Read more about rules](https://github.com/mehdibo/PHPForms/wiki/Validations)
 
 `attribs`:
 
