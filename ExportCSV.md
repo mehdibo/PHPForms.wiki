@@ -7,6 +7,7 @@ The `\PHPForms\ExportCSV()` class is used to export data to a CSV file.
 ## `\PHPForms\ExportCSV()` methods
 
   * [__construct](#construct)
+  * [setFilePath](#setfilepath)
   * [addData](#adddata)
   * [setMap](#setmap)
   * [export](#export)
@@ -16,6 +17,13 @@ The `\PHPForms\ExportCSV()` class is used to export data to a CSV file.
     * `string $file_path`: The CSV file path, if none exists it will be created.
     * `array $data = []`: Data to be exported.
     * `array $map = []`: A map for the data. [Read more here](https://github.com/mehdibo/PHPForms/wiki/Exporter#maps)
+
+
+### setFilePath
+  * Arguments:
+    * `string $file_path`: File path
+
+Set CSV file path
 
 ### addData
   * Arguments:
