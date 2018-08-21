@@ -29,7 +29,9 @@ Here are the rules available in `\PHPForms\Validations`:
 | maxLength | Make sure the field is not longer than the passed length | Maximum length | maxLength[32] |
 | exactLength | Make sure the field is exactly the passed length | Required length | exactLength[10] |
 | greaterThan | Make sure the field is greater than the passed value. If the field is not numeric the validation fails.  | The value to compare | greaterThan[17] |
+| greaterThanEq | Same as greaterThan except it's greater than or equal  | The value to compare | greaterThanEq[17] |
 | lessThan | Make sure the field is less than the passed value. If the field is not numeric the validation fails. | The value to compare | lessThan[100] |
+| lessThanEq | Same as lessThan except it's less than or equal | The value to compare | lessThan[100] |
 | validEmail | Make sure the field is a valid e-mail | N/A |  |
 
 For example, if you want a field to be required and accept 'male' and 'female' only you will pass `required|inList[male,female]` to the `rules` option in the [`Form`](https://github.com/mehdibo/PHPForms/wiki/Forms#fields-options)
